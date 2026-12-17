@@ -8,12 +8,12 @@ We're a group of friends known as **The Fedora**. We mainly work with Lua and Lu
 - Lua / Luau developers
 - Part of The Fedora
 - We work on projects together
-- Always messing around with new ideas
+- I generally do not know
 
-### What we use
+### What we use and make scripts for
 - Lua
 - Luau
-- Roblox
+- Roblox Studio
 
 More projects coming soon.
 
