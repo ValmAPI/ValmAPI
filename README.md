@@ -17,4 +17,4 @@ We're a group of friends known as **The Fedora**. We mainly work with Lua and Lu
 
 More projects coming soon.
 
-<sub>Made by The Fedora.</sub>
+<sub>Love from The Fedora <3.</sub>
