@@ -1,6 +1,6 @@
 # Hello from the Fedora!
 
-Hey, we're Valm.
+Hey, we're Valm, at least that is what our profile says..
 
 We're a group of friends known as **The Fedora**. We mainly work with Lua and Luau, making scripts, tools, and random projects.
 
